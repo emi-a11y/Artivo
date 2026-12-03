@@ -28,7 +28,6 @@
     @include('partials.featured-carousel')
 
     {{-- Shop by category: fades in from the dark featured band --}}
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link href="{{ asset('css/category-tiles.css') }}" rel="stylesheet">
     <section class="cat-section" aria-labelledby="catHeading">
         <div class="container">
@@ -49,9 +48,9 @@
         </div>
     </section>
 
-    <div class="container pb-5">
+    <div class="container home-content">
         {{-- Top artists --}}
-        <section class="mb-5" aria-labelledby="artistHeading">
+        <section class="home-section" aria-labelledby="artistHeading">
             <div class="section-head">
                 <h2 id="artistHeading">Top Artists</h2>
                 <a href="{{ route('artists') }}" class="view-all">View all</a>
@@ -76,7 +75,7 @@
         </section>
 
         {{-- New arrivals --}}
-        <section aria-labelledby="newHeading">
+        <section class="home-section" aria-labelledby="newHeading">
             <div class="section-head">
                 <h2 id="newHeading">New Arrivals</h2>
                 <a href="{{ route('browse') }}" class="view-all">View all</a>

@@ -2,8 +2,6 @@
    Featured Artworks showcase + fade into Shop by Category
    Same palette: orange #FF6200, yellow #FFCC00, charcoal #1A1A1A, white
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap');
-
 .featured-band {
     --cw: 150px;      /* width of a collapsed slide  (set by featured.js) */
     --aw: 520px;      /* width of the open slide      (set by featured.js) */
@@ -20,8 +18,8 @@
 
 .feat-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 1.5rem; }
 .feat-head h2 {
-    margin: 0; color: #fff; font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
-    font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem); font-weight: 700; letter-spacing: -0.01em;
+    margin: 0; color: #fff; font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(1.5rem, 1.25rem + 0.7vw, 1.875rem); font-weight: 700; letter-spacing: -0.02em;
 }
 .feat-controls { display: flex; align-items: center; gap: 0.6rem; }
 .feat-count { font-size: 0.8125rem; color: rgba(255, 255, 255, 0.65); font-variant-numeric: tabular-nums; margin-right: 0.35rem; }
@@ -96,7 +94,7 @@
 }
 .feat-tags { margin: 0 0 0.35rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--artivo-yellow); }
 .feat-title {
-    margin: 0; font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif; font-size: 1.9rem; font-weight: 700;
+    margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 1.9rem; font-weight: 700;
     line-height: 1.1; letter-spacing: -0.01em; color: #fff;
 }
 .feat-artist { margin: 0.3rem 0 0.7rem; font-size: 0.875rem; color: rgba(255, 255, 255, 0.75); }
@@ -109,10 +107,10 @@
 
 /* ---- Fade into Shop by Category ---------------------------------------- */
 .cat-section {
-    padding: 8.5rem 0 3rem; margin-top: -1px;
-    background: linear-gradient(to bottom, var(--artivo-dark) 0, rgba(26, 26, 26, 0.55) 40px, #fff 128px);
+    padding: 4rem 0;
+    background: #fff;
 }
-.cat-section .section-head { margin-top: -1rem; }
+.cat-section .section-head { margin-top: 0; }
 
 /* ---- Smaller screens ---------------------------------------------------- */
 @media (max-width: 991.98px) {

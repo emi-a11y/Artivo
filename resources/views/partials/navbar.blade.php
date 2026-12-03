@@ -57,7 +57,7 @@
                         </div>
                     @else
                         <a href="{{ route('login', ['back' => url()->current()]) }}"
-                            class="btn btn-outline-warning btn-sm px-3">Log in</a>
+                            class="btn artivo-login-btn btn-sm px-3">Log in</a>
                     @endauth
                 </li>
             </ul>

@@ -56,6 +56,9 @@
     <script src="{{ asset('js/ui-polish.js') }}" defer></script>
     <script src="{{ asset('js/confirm-modal.js') }}" defer></script>
     <script src="{{ asset('js/single-submit.js') }}"></script>
+<!-- impeccable-live-start -->
+<script src="http://localhost:8400/live.js?token=d0fc9c72-aceb-4ba7-bc4b-27b009a02660"></script>
+<!-- impeccable-live-end -->
 </body>
 
 </html>

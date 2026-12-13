@@ -12,6 +12,8 @@
         radial-gradient(760px 340px at 50% 70%, rgba(255, 98, 0, 0.16), transparent 70%),
         var(--artivo-dark);
 }
+#artistsBand,
+#artistPortfolio { scroll-margin-top: var(--artists-header-offset, 0px); }
 .artists-title {
     margin: 0; color: #fff; font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
     font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem); font-weight: 700; letter-spacing: -0.01em;
@@ -47,6 +49,16 @@
     background: linear-gradient(160deg, var(--tone-a), var(--tone-b));
 }
 .artist-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; user-select: none; }
+.artist-photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background:
+        linear-gradient(90deg, var(--artivo-dark) 0, transparent 14%, transparent 86%, var(--artivo-dark) 100%),
+        linear-gradient(to top, var(--artivo-dark) 0, rgba(26, 26, 26, 0.92) 10%, transparent 36%);
+    pointer-events: none;
+}
 .tone-0 { --tone-a: #8a3200; --tone-b: #2b1100; }
 .tone-1 { --tone-a: #6b5600; --tone-b: #231c00; }
 .tone-2 { --tone-a: #3a3a3a; --tone-b: #121212; }
@@ -68,6 +80,245 @@
 .artist-meta { margin: 0.35rem 0 0; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--artivo-yellow); }
 .artist-cta { margin-top: 0.85rem; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s; }
 .artist-slide.is-active .artist-cta { opacity: 1; visibility: visible; transform: none; transition: opacity 0.45s ease 0.3s, transform 0.45s ease 0.3s, visibility 0s; }
+
+.artist-portfolio-trigger {
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--artivo-yellow);
+    border-radius: 999px;
+    padding: 6px 16px;
+    background: var(--artivo-yellow);
+    color: var(--artivo-dark);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 180ms ease-out, transform 180ms ease-out;
+}
+.artist-portfolio-trigger:hover {
+    background: #e6b800;
+    color: var(--artivo-dark);
+    transform: translateY(-2px);
+}
+
+.artist-portfolio {
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    height: 0;
+    pointer-events: none;
+    background: var(--artivo-dark);
+    box-shadow: inset 0 1px 0 rgba(255, 204, 0, 0.35);
+    color: #fff;
+}
+.artist-portfolio.is-open {
+    overflow: visible;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+.artist-portfolio .container {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+.artist-portfolio-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+.artist-portfolio-head p {
+    margin: 0 0 0.2rem;
+    color: var(--artivo-yellow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+.artist-portfolio-head h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 1.25rem + 1vw, 2.25rem);
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+.artist-portfolio-head > div > span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.8125rem;
+}
+.artist-portfolio-close {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--artivo-yellow);
+    border-radius: 50%;
+    background: var(--artivo-yellow);
+    color: var(--artivo-dark);
+    display: inline-grid;
+    place-items: center;
+}
+.artist-portfolio-close:hover {
+    border-color: var(--artivo-orange);
+    color: var(--artivo-orange-text);
+}
+.artist-portfolio-layout {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: start;
+    gap: 32px;
+}
+.artist-portfolio-grid {
+    grid-column: 2;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+.artist-portfolio-grid.is-animating .portfolio-art-card,
+.artist-portfolio-grid.is-animating .portfolio-art-media img {
+    transition: none;
+}
+.artist-portfolio-card-slot {
+    position: relative;
+    grid-column: 1;
+    grid-row: 1;
+    width: 300px;
+    height: 440px;
+    border-radius: 24px;
+    overflow: hidden;
+}
+.artist-portfolio-card-slot > .artist-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.artist-photo-placeholder {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 34%, rgba(255, 98, 0, 0.12), transparent 58%),
+        linear-gradient(160deg, var(--tone-a), var(--tone-b)),
+        #111;
+}
+.artist-photo-placeholder::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg, var(--artivo-dark) 0, transparent 14%, transparent 86%, var(--artivo-dark) 100%),
+        linear-gradient(to top, var(--artivo-dark) 0, rgba(26, 26, 26, 0.92) 10%, transparent 40%);
+}
+.portfolio-art-card {
+    min-width: 0;
+    min-height: 344px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 14px;
+    background: #242424;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+    transition: transform 220ms ease-out, border-color 220ms ease-out, box-shadow 220ms ease-out;
+}
+.portfolio-art-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 204, 0, 0.58);
+    box-shadow: 0 14px 28px rgba(255, 98, 0, 0.12);
+}
+.portfolio-art-media {
+    aspect-ratio: 1.32;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #f4f1ea;
+}
+.portfolio-art-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 220ms ease-out;
+}
+.portfolio-art-card:hover .portfolio-art-media img {
+    transform: scale(1.03);
+}
+.portfolio-art-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 118px;
+    padding-top: 10px;
+}
+.portfolio-art-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 8px;
+}
+.portfolio-art-heading h3 {
+    min-width: 0;
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+.portfolio-art-heading h3 a {
+    color: #fff;
+}
+.portfolio-art-heading p {
+    margin: 3px 0 0;
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 0.75rem;
+}
+.portfolio-art-price {
+    flex: 0 0 auto;
+    color: var(--artivo-orange);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+.portfolio-art-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 10px;
+}
+.portfolio-art-actions form {
+    margin: 0;
+}
+.portfolio-add-btn {
+    min-height: 32px;
+    border: 1px solid var(--artivo-orange);
+    border-radius: 7px;
+    background: var(--artivo-orange);
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+.portfolio-add-btn:hover {
+    background: var(--artivo-orange-dark);
+    border-color: var(--artivo-orange-dark);
+}
+.portfolio-heart-btn {
+    width: 32px;
+    height: 32px;
+    display: inline-grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 50%;
+    background: transparent;
+    color: #fff;
+}
+.portfolio-heart-btn:hover,
+.portfolio-heart-btn:focus-visible {
+    border-color: var(--artivo-yellow);
+    color: var(--artivo-yellow);
+}
 
 /* ---- Platform glow under the open artist ------------------------------- */
 .artists-platform {
@@ -97,6 +348,26 @@
     .artist-name { font-size: 1.35rem; }
     .artist-initial { font-size: 5rem; }
     .artists-arrow { width: 42px; height: 42px; border-radius: 12px; }
+    .artist-portfolio-head { margin-bottom: 1rem; }
+    .artist-portfolio-layout {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+    .artist-portfolio-card-slot {
+        grid-column: 1;
+        grid-row: 1;
+        width: 230px;
+        height: 340px;
+        justify-self: center;
+    }
+    .artist-portfolio-grid {
+        grid-column: 1;
+        grid-row: 2;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+    .portfolio-art-card { min-height: 288px; }
+    .artist-portfolio .container { padding-top: 1.5rem; padding-bottom: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
     .artists-track, .artist-slide, .artist-cta { transition: none; }

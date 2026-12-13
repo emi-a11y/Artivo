@@ -12,6 +12,9 @@ class ArtistController extends Controller
         $artists = User::where('role', 'Artist')
             ->where('status', '!=', 'Blocked')
             ->withCount(['artworks' => fn ($q) => $q->where('status', 'Published')])
+            ->with(['artworks' => fn ($q) => $q->where('status', 'Published')
+                ->with(['category', 'genre'])
+                ->latest()])
             ->orderByRaw('photo_path IS NULL')   // artists with a picture first
             ->orderByDesc('artworks_count')
             ->orderBy('name')

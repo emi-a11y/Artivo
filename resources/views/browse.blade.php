@@ -3,6 +3,7 @@
 @section('title', 'Browse Artworks')
 
 @section('content')
+<div class="browse-bolder">
 <div class="container py-4 py-lg-5">
     <nav aria-label="breadcrumb">
         <ol class="breadcrumb artivo-breadcrumb mb-2">
@@ -114,5 +115,6 @@
             @include('partials.paginator', ['paginator' => $artworks, 'navClass' => 'mt-5', 'class' => 'artivo-pagination justify-content-center'])
         </section>
     </div>
+</div>
 </div>
 @endsection

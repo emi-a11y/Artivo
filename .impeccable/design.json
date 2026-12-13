@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T04:06:11.914Z",
+  "title": "Design System: Artivo",
+  "extensions": {
+    "colorMeta": {
+      "ember-orange": {
+        "role": "primary",
+        "displayName": "Ember Orange",
+        "tonalRamp": ["oklch(15% 0.045 42.3)", "oklch(27% 0.081 42.3)", "oklch(39% 0.117 42.3)", "oklch(51% 0.153 42.3)", "oklch(63% 0.189 42.3)", "oklch(75% 0.158 42.3)", "oklch(85% 0.086 42.3)", "oklch(95% 0.017 42.3)"]
+      },
+      "orange-deep": {
+        "role": "primary",
+        "displayName": "Deep Ember",
+        "tonalRamp": ["oklch(15% 0.045 42.6)", "oklch(27% 0.081 42.6)", "oklch(39% 0.116 42.6)", "oklch(51% 0.152 42.6)", "oklch(63% 0.187 42.6)", "oklch(75% 0.158 42.6)", "oklch(85% 0.086 42.6)", "oklch(95% 0.015 42.6)"]
+      },
+      "orange-text": {
+        "role": "primary",
+        "displayName": "Readable Ember",
+        "tonalRamp": ["oklch(15% 0.045 42.8)", "oklch(27% 0.080 42.8)", "oklch(39% 0.116 42.8)", "oklch(51% 0.152 42.8)", "oklch(63% 0.168 42.8)", "oklch(75% 0.148 42.8)", "oklch(85% 0.080 42.8)", "oklch(95% 0.013 42.8)"]
+      },
+      "gallery-yellow": {
+        "role": "secondary",
+        "displayName": "Gallery Yellow",
+        "tonalRamp": ["oklch(15% 0.031 90.4)", "oklch(27% 0.055 90.4)", "oklch(39% 0.080 90.4)", "oklch(51% 0.104 90.4)", "oklch(63% 0.129 90.4)", "oklch(75% 0.153 90.4)", "oklch(85% 0.085 90.4)", "oklch(95% 0.014 90.4)"]
+      },
+      "deep-charcoal": {
+        "role": "neutral",
+        "displayName": "Deep Charcoal",
+        "tonalRamp": ["oklch(15% 0.000 0)", "oklch(27% 0.000 0)", "oklch(39% 0.000 0)", "oklch(51% 0.000 0)", "oklch(63% 0.000 0)", "oklch(75% 0.000 0)", "oklch(85% 0.000 0)", "oklch(95% 0.000 0)"]
+      },
+      "charcoal-surface": {
+        "role": "neutral",
+        "displayName": "Raised Charcoal",
+        "tonalRamp": ["oklch(15% 0.000 0)", "oklch(27% 0.000 0)", "oklch(39% 0.000 0)", "oklch(51% 0.000 0)", "oklch(63% 0.000 0)", "oklch(75% 0.000 0)", "oklch(85% 0.000 0)", "oklch(95% 0.000 0)"]
+      },
+      "paper-white": {
+        "role": "neutral",
+        "displayName": "Gallery White",
+        "tonalRamp": ["oklch(15% 0.000 0)", "oklch(27% 0.000 0)", "oklch(39% 0.000 0)", "oklch(51% 0.000 0)", "oklch(63% 0.000 0)", "oklch(75% 0.000 0)", "oklch(85% 0.000 0)", "oklch(95% 0.000 0)"]
+      },
+      "warm-image-mat": {
+        "role": "neutral",
+        "displayName": "Warm Image Mat",
+        "tonalRamp": ["oklch(15% 0.005 87.5)", "oklch(27% 0.009 87.5)", "oklch(39% 0.010 87.5)", "oklch(51% 0.010 87.5)", "oklch(63% 0.010 87.5)", "oklch(75% 0.009 87.5)", "oklch(85% 0.005 87.5)", "oklch(95% 0.001 87.5)"]
+      },
+      "muted-gray": {
+        "role": "neutral",
+        "displayName": "Muted Gray",
+        "tonalRamp": ["oklch(15% 0.000 0)", "oklch(27% 0.000 0)", "oklch(39% 0.000 0)", "oklch(51% 0.000 0)", "oklch(63% 0.000 0)", "oklch(75% 0.000 0)", "oklch(85% 0.000 0)", "oklch(95% 0.000 0)"]
+      },
+      "divider-gray": {
+        "role": "neutral",
+        "displayName": "Divider Gray",
+        "tonalRamp": ["oklch(15% 0.000 0)", "oklch(27% 0.000 0)", "oklch(39% 0.000 0)", "oklch(51% 0.000 0)", "oklch(63% 0.000 0)", "oklch(75% 0.000 0)", "oklch(85% 0.000 0)", "oklch(95% 0.000 0)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Inter hero headline and high-priority page titles."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Section headings and editorial group labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Catalog descriptions and supporting interface copy."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Button labels and purchase actions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Eyebrows and compact uppercase metadata."
+      },
+      "showcase": {
+        "displayName": "Artist Showcase",
+        "purpose": "Bricolage Grotesque accent for artist carousel and portfolio headings."
+      }
+    },
+    "shadows": [
+      {
+        "name": "action-glow",
+        "value": "0 6px 14px rgba(255, 98, 0, 0.18)",
+        "purpose": "Subtle separation for the storefront sign-in action."
+      },
+      {
+        "name": "category-rest",
+        "value": "0 6px 18px rgba(26, 26, 26, 0.18)",
+        "purpose": "Ambient depth under image-led category tiles."
+      },
+      {
+        "name": "artwork-hover",
+        "value": "0 18px 32px rgba(0, 0, 0, 0.32)",
+        "purpose": "Hover elevation for dark browse artwork cards."
+      },
+      {
+        "name": "modal",
+        "value": "0 24px 60px rgba(26, 26, 26, 0.28)",
+        "purpose": "Separate a dialog from its backdrop."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-feedback",
+        "value": "150–250ms ease",
+        "purpose": "Button, input, and navigation state changes."
+      },
+      {
+        "name": "showcase-slide",
+        "value": "0.65s cubic-bezier(0.22, 0.8, 0.3, 1)",
+        "purpose": "Active/inactive slide and track movement in image showcases."
+      },
+      {
+        "name": "artist-photo-flip",
+        "value": "0.6s power3.out",
+        "purpose": "Artist portrait movement between carousel and portfolio."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Remove positional showcase movement and nonessential reveal motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "576px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "992px"
+      },
+      {
+        "name": "xl",
+        "value": "1200px"
+      },
+      {
+        "name": "xxl",
+        "value": "1400px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast orange action for the next important step.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">Browse Artworks</button>",
+      "css": ".ds-button-primary { border: 1px solid var(--artivo-orange, #FF6200); border-radius: 6px; padding: 8px 24px; background: var(--artivo-orange, #FF6200); color: #fff; font: 600 1rem/1.5 Inter, system-ui, sans-serif; cursor: pointer; transition: transform .15s ease, box-shadow .2s ease, background-color .2s ease; } .ds-button-primary:focus-visible { outline: 2px solid var(--artivo-yellow, #FFCC00); outline-offset: 3px; } @media (hover: hover) and (pointer: fine) { .ds-button-primary:hover { background: var(--artivo-orange-dark, #E05600); transform: translateY(-1px); box-shadow: 0 6px 16px rgba(255, 98, 0, .32); } }"
+    },
+    {
+      "name": "Outlined Action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A clear secondary action that fills with orange on hover.",
+      "html": "<button class=\"ds-button-outline\" type=\"button\">Add to wishlist</button>",
+      "css": ".ds-button-outline { border: 1px solid var(--artivo-orange, #FF6200); border-radius: 6px; padding: 6px 12px; background: #fff; color: var(--artivo-orange-text, #C24A00); font: 600 .875rem/1.5 Inter, system-ui, sans-serif; cursor: pointer; transition: color .2s ease, background-color .2s ease, box-shadow .2s ease; } .ds-button-outline:focus-visible { outline: 2px solid var(--artivo-orange, #FF6200); outline-offset: 2px; } @media (hover: hover) and (pointer: fine) { .ds-button-outline:hover { background: var(--artivo-orange, #FF6200); color: #fff; box-shadow: 0 4px 12px rgba(255, 98, 0, .25); } }"
+    },
+    {
+      "name": "Header Search",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Pill-shaped storefront search field, white against the dark header.",
+      "html": "<input class=\"ds-search-field\" type=\"search\" aria-label=\"Search artworks and artists\" placeholder=\"Search artworks, artists...\">",
+      "css": ".ds-search-field { width: 100%; height: 37px; border: 0; border-radius: 999px; padding: 8px 18px; background: #fff; color: var(--artivo-dark, #1A1A1A); font: 400 .875rem/1.5 Inter, system-ui, sans-serif; } .ds-search-field:focus-visible { outline: 0; box-shadow: 0 0 0 .25rem rgba(255, 204, 0, .45); }"
+    },
+    {
+      "name": "Storefront Navigation",
+      "kind": "nav",
+      "refersTo": "storefront-navigation",
+      "description": "Sticky charcoal navigation with white links, yellow active state, and an orange sign-in action.",
+      "html": "<nav class=\"ds-store-nav\" aria-label=\"Main navigation\"><a class=\"ds-store-brand\" href=\"#\">Artivo</a><a href=\"#\">Browse</a><a href=\"#\" aria-current=\"page\">Artists</a><button type=\"button\">Log in</button></nav>",
+      "css": ".ds-store-nav { min-height: 64px; display: flex; align-items: center; gap: 20px; padding: 10px 24px; background: var(--artivo-dark, #1A1A1A); color: #fff; font: 600 .875rem/1.4 Inter, system-ui, sans-serif; } .ds-store-nav a { color: #fff; text-decoration: none; } .ds-store-nav a:hover, .ds-store-nav a[aria-current=page] { color: var(--artivo-yellow, #FFCC00); } .ds-store-brand { margin-right: auto; font-size: 1.25rem; font-weight: 700; } .ds-store-nav button { border: 0; border-radius: 10px; padding: 7px 18px; background: var(--artivo-orange, #FF6200); color: #fff; font: inherit; cursor: pointer; } .ds-store-nav button:focus-visible { outline: 3px solid rgba(255, 204, 0, .55); outline-offset: 3px; }"
+    },
+    {
+      "name": "Light Artwork Card",
+      "kind": "card",
+      "refersTo": "artwork-card",
+      "description": "Open catalog card where image and metadata carry hierarchy instead of a heavy frame.",
+      "html": "<article class=\"ds-artwork-card\"><div class=\"ds-artwork-media\" role=\"img\" aria-label=\"Artwork preview\">Artwork</div><h3>Quiet Garden</h3><p>by Mira Santos</p><strong>₱590.00</strong></article>",
+      "css": ".ds-artwork-card { min-width: 0; color: var(--artivo-dark, #1A1A1A); font-family: Inter, system-ui, sans-serif; } .ds-artwork-media { aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; border-radius: 8px; background: #F4F1EA; color: #6B6B6B; font-size: .75rem; } .ds-artwork-card h3 { margin: 10px 0 2px; font-size: .9375rem; font-weight: 600; } .ds-artwork-card p { margin: 0; color: #6B6B6B; font-size: .8125rem; } .ds-artwork-card strong { display: block; margin-top: 6px; color: var(--artivo-orange-text, #C24A00); font-size: .875rem; }"
+    },
+    {
+      "name": "Dark Gallery Artwork Card",
+      "kind": "card",
+      "refersTo": "gallery-artwork-card",
+      "description": "Dark browse variant with a restrained border and hover-only lift.",
+      "html": "<article class=\"ds-gallery-card\"><div class=\"ds-gallery-media\" role=\"img\" aria-label=\"Artwork preview\">Artwork</div><h3>Velvetpaw</h3><p>by Clyde Mendoza</p><strong>₱590.00</strong></article>",
+      "css": ".ds-gallery-card { min-width: 0; padding: 10px; border: 1px solid rgba(255, 204, 0, .22); border-radius: 12px; background: #262626; color: #fff; font-family: Inter, system-ui, sans-serif; transition: transform .22s ease-out, border-color .22s ease-out, box-shadow .22s ease-out; } .ds-gallery-media { aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; border-radius: 8px; background: #F4F1EA; color: #6B6B6B; font-size: .75rem; } .ds-gallery-card h3 { margin: 10px 0 2px; font-size: .9375rem; font-weight: 700; } .ds-gallery-card p { margin: 0; color: rgba(255, 255, 255, .7); font-size: .8125rem; } .ds-gallery-card strong { display: block; margin-top: 6px; color: var(--artivo-yellow, #FFCC00); font-size: .875rem; } @media (hover: hover) and (pointer: fine) { .ds-gallery-card:hover { transform: translateY(-4px) scale(1.01); border-color: var(--artivo-yellow, #FFCC00); box-shadow: 0 18px 32px rgba(0, 0, 0, .32); } }"
+    },
+    {
+      "name": "Category Tile",
+      "kind": "card",
+      "refersTo": "category-tile",
+      "description": "Image-led category link with a dark text-safe fade and yellow underline cue.",
+      "html": "<a class=\"ds-category-tile\" href=\"#\"><span>Pixel Art</span></a>",
+      "css": ".ds-category-tile { min-height: 190px; display: flex; align-items: flex-end; padding: 18px; border-radius: 14px; background: radial-gradient(120% 90% at 85% 0%, rgba(255, 98, 0, .45), transparent 60%), linear-gradient(160deg, #2B2B2B, var(--artivo-dark, #1A1A1A)); color: #fff; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; } .ds-category-tile span { font: 700 1.55rem/1.1 Inter, system-ui, sans-serif; } .ds-category-tile span::after { content: ''; display: block; width: 28px; height: 3px; margin-top: 9px; border-radius: 2px; background: var(--artivo-yellow, #FFCC00); transition: width .25s ease; } .ds-category-tile:focus-visible { outline: 3px solid var(--artivo-yellow, #FFCC00); outline-offset: 3px; } @media (hover: hover) and (pointer: fine) { .ds-category-tile:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(26, 26, 26, .28); color: #fff; } .ds-category-tile:hover span::after { width: 64px; } }"
+    },
+    {
+      "name": "Featured Carousel Slide",
+      "kind": "custom",
+      "refersTo": "featured-slide",
+      "description": "Immersive charcoal showcase slide; active work expands and gains a readable caption fade.",
+      "html": "<article class=\"ds-feature-slide\"><div class=\"ds-feature-image\" role=\"img\" aria-label=\"Featured artwork\"></div><div class=\"ds-feature-copy\"><small>HANDPICKED</small><h3>Featured artwork</h3><p>Artist name · Digital illustration</p></div></article>",
+      "css": ".ds-feature-slide { position: relative; width: 100%; height: 460px; overflow: hidden; border-radius: 22px; background: #111; color: #fff; } .ds-feature-image { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 35%, rgba(255, 204, 0, .28), transparent 48%), linear-gradient(145deg, #5C2600, #1A1A1A 72%); } .ds-feature-copy { position: absolute; inset: auto 0 0; padding: 24px; background: linear-gradient(to top, rgba(10, 10, 10, .96) 12%, transparent); } .ds-feature-copy small { color: var(--artivo-yellow, #FFCC00); font-size: .75rem; font-weight: 600; letter-spacing: .06em; } .ds-feature-copy h3 { margin: 8px 0 4px; font: 700 1.9rem/1.1 Inter, system-ui, sans-serif; } .ds-feature-copy p { margin: 0; color: rgba(255, 255, 255, .75); font-size: .875rem; }"
+    },
+    {
+      "name": "Artist Portfolio Portrait",
+      "kind": "custom",
+      "refersTo": "artist-photo-card",
+      "description": "Portrait frame with dark edge fades and a carousel-to-portfolio FLIP transition.",
+      "html": "<div class=\"ds-artist-portrait\" role=\"img\" aria-label=\"Artist portrait\"><span><strong>Artist Name</strong><small>5 artworks</small></span></div>",
+      "css": ".ds-artist-portrait { position: relative; width: 300px; height: 440px; overflow: hidden; border-radius: 24px; background: linear-gradient(160deg, #8A3200, #2B1100); color: #fff; } .ds-artist-portrait::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #1A1A1A, transparent 14%, transparent 86%, #1A1A1A), linear-gradient(to top, #1A1A1A, rgba(26, 26, 26, 0) 58%); } .ds-artist-portrait span { position: absolute; inset: auto 18px 20px; display: grid; gap: 5px; text-align: center; } .ds-artist-portrait strong { font: 700 1.7rem/1.1 'Bricolage Grotesque', Inter, system-ui, sans-serif; } .ds-artist-portrait small { color: var(--artivo-yellow, #FFCC00); font: 600 .75rem/1.4 Inter, system-ui, sans-serif; text-transform: uppercase; }"
+    },
+    {
+      "name": "Admin Status Marker",
+      "kind": "chip",
+      "refersTo": "admin-status-marker",
+      "description": "Payment and order status uses marker fill, not color alone, to communicate state.",
+      "html": "<span class=\"ds-status ds-status--pending\">Pending</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 8px; color: var(--artivo-dark, #1A1A1A); font: 600 .8125rem/1.4 Inter, system-ui, sans-serif; white-space: nowrap; } .ds-status::before { content: ''; width: 10px; height: 10px; flex: 0 0 10px; box-sizing: border-box; border: 2px solid var(--artivo-orange, #FF6200); border-radius: 50%; } .ds-status--paid::before { background: var(--artivo-orange, #FF6200); } .ds-status--pending::before { background: conic-gradient(var(--artivo-orange, #FF6200) 0 50%, transparent 0); } .ds-status--blocked { color: #777; font-weight: 500; } .ds-status--blocked::before { border-color: #A5A5A5; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Artist’s Studio Market",
+    "overview": "Artivo pairs an artist-led marketplace with an immersive gallery stage. Charcoal frames featured work; Ember Orange and Gallery Yellow guide discovery and purchase. White and warm image-mat surfaces give catalog browsing and administration a calmer, more scan-friendly counterpoint.\n\nInter is the shared interface voice. Bricolage Grotesque is a local accent for the artist showcase, not a second global type system. Everyday controls stay direct and tactile; expressive movement belongs to image-led showcases and purposeful transitions, while artwork remains the focus.",
+    "keyCharacteristics": [
+      "Art-first compositions with high-contrast gallery bands.",
+      "Clear commerce actions in Ember Orange; Gallery Yellow signals emphasis and active states.",
+      "Lighter catalog and admin surfaces balance the immersive dark sections.",
+      "Soft elevation responds to interaction instead of separating every surface."
+    ],
+    "rules": [
+      {
+        "name": "The Orange-on-Paper Rule",
+        "body": "Use Readable Ember for small orange text on white; reserve Ember Orange primarily for fills and accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow-on-Charcoal Rule",
+        "body": "Gallery Yellow is a signal color for dark surfaces, not a body-text color on white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Artist-Only Accent Rule",
+        "body": "Keep Bricolage Grotesque within the artist showcase; the rest of the interface speaks in Inter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tonal-First Rule",
+        "body": "Use surface contrast before shadow; reserve elevation for a clear layer or interactive response.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use Ember Orange for primary actions and Readable Ember for small orange text on light surfaces.",
+      "Do use Gallery Yellow as a short emphasis on charcoal, or with dark text when it is a button fill.",
+      "Do let artwork occupy the strongest visual area in gallery and catalog components.",
+      "Do keep focus states visible and make hover-only movement conditional on a fine pointer.",
+      "Do preserve a quieter light surface for dense browsing, forms, and administrative work."
+    ],
+    "donts": [
+      "Don't use bright Ember Orange as small text on white when Readable Ember is available.",
+      "Don't use Gallery Yellow as small body text on a white surface.",
+      "Don't add persistent shadows to every card; let surface tone and spacing do most of the grouping.",
+      "Don't apply the dark showcase treatment to every storefront or admin page.",
+      "Don't use color alone to communicate payment or order status."
+    ]
+  }
+}

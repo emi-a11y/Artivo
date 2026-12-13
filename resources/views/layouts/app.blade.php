@@ -32,7 +32,12 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
     <script src="{{ asset('js/artivo.js') }}"></script>
     <script src="{{ asset('js/ui-polish.js') }}" defer></script>
+<!-- impeccable-live-start -->
+<script src="http://localhost:8400/live.js?token=d0fc9c72-aceb-4ba7-bc4b-27b009a02660"></script>
+<!-- impeccable-live-end -->
 </body>
 </html>

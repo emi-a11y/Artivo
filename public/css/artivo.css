@@ -88,6 +88,32 @@ a { text-decoration: none; }
     --bs-btn-active-border-color: #FFCC00;
 }
 
+.artivo-login-btn {
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--artivo-orange);
+    border-radius: 10px;
+    padding: 7px 18px;
+    background: var(--artivo-orange);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 6px 14px rgba(255, 98, 0, 0.18);
+    text-decoration: none;
+}
+.artivo-login-btn:hover {
+    background: var(--artivo-orange-dark);
+    border-color: var(--artivo-orange-dark);
+    color: #fff;
+    transform: translateY(-1px);
+}
+.artivo-login-btn:focus-visible {
+    outline: 3px solid rgba(255, 204, 0, 0.55);
+    outline-offset: 3px;
+}
+
 .btn-outline-secondary {
     --bs-btn-color: #5c5c5c;
     --bs-btn-border-color: #c4c4c4;
@@ -183,10 +209,36 @@ a.art-ph:hover { background: rgba(255, 204, 0, 0.26); color: var(--artivo-dark);
 .seller-cta h2 { font-size: 1.625rem; font-weight: 700; }
 
 /* ---- Section headings ------------------------------------------------- */
-.section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; gap: 1rem; }
-.section-head h2 { font-size: 1.5rem; font-weight: 600; margin: 0; }
+.section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; gap: 1rem; }
+.section-head h2 {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: clamp(1.5rem, 1.25rem + 0.7vw, 1.875rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    margin: 0;
+}
 .view-all { color: var(--artivo-orange-text); font-weight: 600; font-size: 0.875rem; white-space: nowrap; }
 .view-all:hover { text-decoration: underline; }
+
+.home-content {
+    padding-top: 4.25rem;
+    padding-bottom: 4.25rem;
+}
+.home-section + .home-section {
+    margin-top: 4rem;
+}
+
+@media (max-width: 575.98px) {
+    .home-content {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    .home-section + .home-section {
+        margin-top: 3rem;
+    }
+}
+
 .page-title { font-size: calc(1.6rem + 0.8vw); font-weight: 700; }
 @media (min-width: 1200px) {
     .page-title { font-size: 2rem; }
@@ -309,3 +361,74 @@ a.art-ph:hover { background: rgba(255, 204, 0, 0.26); color: var(--artivo-dark);
 .filter-option.active { background: rgba(255, 98, 0, 0.1); border-color: var(--artivo-orange); color: var(--artivo-orange-text); font-weight: 600; }
 .filter-option:focus-visible { outline: 2px solid var(--artivo-orange); outline-offset: 2px; }
 .filter-x { font-size: 1.1rem; line-height: 1; }
+
+/* ---- Bolder browse stage ----------------------------------------------- */
+.browse-bolder {
+    min-height: 720px;
+    background: var(--artivo-dark);
+    color: #fff;
+}
+.browse-bolder .container {
+    color: #fff;
+}
+.browse-bolder .page-title,
+.browse-bolder .filter-title,
+.browse-bolder .filter-label,
+.browse-bolder .results-count {
+    color: #fff;
+}
+.browse-bolder .artivo-breadcrumb,
+.browse-bolder .artivo-breadcrumb a,
+.browse-bolder .artivo-breadcrumb .active {
+    color: rgba(255, 255, 255, 0.78);
+}
+.browse-bolder .artwork-card {
+    background: #262626;
+    border: 1px solid rgba(255, 204, 0, 0.22);
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.24);
+    transition: transform 220ms ease-out, border-color 220ms ease-out, box-shadow 220ms ease-out;
+}
+.browse-bolder .artwork-card:hover {
+    border-color: var(--artivo-yellow);
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 0 18px 32px rgba(0, 0, 0, 0.32);
+}
+.browse-bolder .artwork-title a,
+.browse-bolder .artwork-artist {
+    color: rgba(255, 255, 255, 0.82);
+}
+.browse-bolder .artwork-title a:hover {
+    color: var(--artivo-yellow);
+}
+.browse-bolder .art-ph {
+    border-radius: 8px;
+    border: 0;
+}
+.browse-bolder .price {
+    color: var(--artivo-yellow);
+}
+.browse-bolder .btn-outline-primary {
+    --bs-btn-color: var(--artivo-yellow);
+    --bs-btn-border-color: var(--artivo-yellow);
+    --bs-btn-hover-color: var(--artivo-dark);
+    --bs-btn-hover-bg: var(--artivo-yellow);
+    --bs-btn-hover-border-color: var(--artivo-yellow);
+}
+.browse-bolder .filter-option {
+    color: rgba(255, 255, 255, 0.78);
+}
+.browse-bolder .filter-option:hover {
+    background: rgba(255, 204, 0, 0.12);
+    color: #fff;
+}
+.browse-bolder .filter-option.active {
+    background: var(--artivo-yellow);
+    border-color: var(--artivo-yellow);
+    color: var(--artivo-dark);
+}
+.browse-bolder .form-control,
+.browse-bolder .form-select {
+    background: #fff;
+}

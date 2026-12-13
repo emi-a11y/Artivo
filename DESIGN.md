@@ -15,7 +15,7 @@ colors:
 typography:
   display:
     fontFamily: "Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif"
-    fontSize: "calc(1.75rem + 1.6vw)"
+    fontSize: "clamp(1.75rem, calc(1.75rem + 1.6vw), 2.75rem)"
     fontWeight: 700
     lineHeight: 1.15
   headline:
@@ -97,7 +97,6 @@ components:
     textColor: "{colors.paper-white}"
     rounded: "{rounded.tile}"
     padding: "14px 18px"
-    height: "190px"
   featured-slide:
     rounded: "{rounded.feature}"
     height: "460px"
@@ -107,8 +106,6 @@ components:
     height: "440px"
   admin-status-marker:
     textColor: "{colors.deep-charcoal}"
-    typography: "{typography.label}"
-    rounded: "{rounded.pill}"
 ---
 
 # Design System: Artivo
@@ -193,7 +190,7 @@ Depth is tonal first: charcoal and white surfaces establish the major layers, wh
 
 ## Shapes
 
-The form language is rectangular with softened corners. Compact controls use the smallest radii; artwork, category, feature, and artist cards take progressively rounder silhouettes. Search fields and state markers use pill shapes. Artwork images are cropped or contained according to their role, with warm mats and soft gradients protecting legibility without masking the image.
+The form language is rectangular with softened corners. Compact controls use the smallest radii; artwork, category, feature, and artist cards take progressively rounder silhouettes. Search fields and filter chips use pill shapes; payment states use a small circular marker. Artwork images are cropped or contained according to their role, with warm mats and soft gradients protecting legibility without masking the image.
 
 ## Components
 
